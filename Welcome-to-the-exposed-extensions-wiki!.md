@@ -48,7 +48,7 @@ val actualBooks = books.selectAll().map(books::toRecord)
 
 ## Tenant Isolation
 
-This is implemented using [Exposed's](https://github.com/tpasipanodya/Exposed) default scopes. To use, simply 
+This is implemented using [Exposed's](https://github.com/tpasipanodya/Exposed) default filters. To use, simply 
 instantiate/extend your table from either `TenantScopedLongIdTable` or `TenantScopedUuidTable`.
 `TenantScopedSoftDeletableLongIdTable` and `TenantScopedSoftDeletableUuidTable` also provide tenant isolation
 with soft deletes. 
@@ -90,7 +90,7 @@ This will also apply to all SQL commands including updates and joins.
 
 ## Soft Deletes
 
-This is implemented using [Exposed's](https://github.com/tpasipanodya/Exposed) default scopes. To use, simply
+This is implemented using [Exposed's](https://github.com/tpasipanodya/Exposed) default filters. To use, simply
 instantiate/extend your table from either `SoftDeletableLongIdTable` or `SoftDeletableUuidTable`.
 `TenantScopedSoftDeletableLongIdTable` and `TenantScopedSoftDeletableUuidTable` also provides soft deletes
 support with tenant isolation.
